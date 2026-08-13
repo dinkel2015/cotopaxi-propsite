@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Uphill mark: the cover art's sunrise-and-ridge, reduced to a favicon.
+       Colors sampled from Cotopaxi_Cover_Image.png. Square corners — cotopaxi.com
+       uses border-radius 0px on every component checked. -->
+  <rect width="64" height="64" fill="#F5DAA5"/>
+  <circle cx="34" cy="27" r="14" fill="#EA8E0E"/>
+  <path d="M0 64 L18 30 L33 64 Z" fill="#1D7778"/>
+  <path d="M22 64 L42 24 L64 64 Z" fill="#DD2545"/>
+  <path d="M42 64 L56 38 L64 55 L64 64 Z" fill="#DD6528"/>
+</svg>

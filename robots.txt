@@ -1,0 +1,4 @@
+# Pitch site — not for public indexing until Cotopaxi has seen it.
+# DELETE THIS FILE (or empty the Disallow) at public launch.
+User-agent: *
+Disallow: /
